@@ -7,7 +7,7 @@
 ## 📰 News
 
 - **[Nov 2026]** 🎤 Presented our paper "CROWN: Carbon-and Price-Aware Multi-Objective Reinforcement Learning for Battery Energy Management under Integrity Attacks" at [*IEEE TPS 2026*](https://tps.ieee-cs.org/2026/) in San Jose, CA.
-- **[Oct 2026]** 🎤 Presented our paper "Trust-Based Localization of Compromised Meters in EV-Integrated Smart Grids under Energy Theft Attacks" with a poster at [*IEEE SmartGridComm 2026*](https://sgc2026.ieee-smartgridcomm.org/) in College Station, TX.
+- **[Oct 2026]** 🎤 Presented our paper "[Trust-Based Localization of Compromised Meters in EV-Integrated Smart Grids under Energy Theft Attacks](https://ieeexplore.ieee.org/abstract/document/11801176)" with a poster at [*IEEE SmartGridComm 2026*](https://sgc2026.ieee-smartgridcomm.org/) in College Station, TX.
 - **[Oct 2026]** 🎉 Paper accepted at the *IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications* ([*IEEE TPS 2026*](https://tps.ieee-cs.org/2026/))!
 - **[Jul 2026]** 🎉 Paper accepted at the *IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids 2026* ([*IEEE SmartGridComm 2026*](https://sgc2026.ieee-smartgridcomm.org/)) CPS Workshop!
 - **[Jan 2026]** 🎓 Passed both the PRELIMINARY and COMPREHENSIVE examinations for my PhD program!
